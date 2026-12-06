@@ -1,7 +1,11 @@
-<<<<<<< HEAD
+
 ohh hello
-=======
+
 something smooth!!
->>>>>>> change-a
+
 hi
+ HEAD
 wow!😂
+
+well adding this line on github😂
+ 
