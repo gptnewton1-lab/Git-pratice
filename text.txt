@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 ohh hello
+=======
+something smooth!!
+>>>>>>> change-a
 hi
